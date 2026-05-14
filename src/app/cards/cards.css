@@ -1,0 +1,51 @@
+.cards {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  overflow: hidden;
+  height: 100%;
+}
+
+.cards:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+.cards-img-top {
+  height: 200px;
+  object-fit: contain;
+  transition: transform 0.5s ease;
+  padding: 1.5rem;
+}
+
+.cards:hover .cards-img-top {
+  transform: scale(1.05);
+}
+
+.card-title {
+  color: #333;
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.card-price {
+  color: #2c3e50;
+  font-size: 1.5rem;
+  margin-top: 1rem;
+}
+
+.btn-outline-dark {
+  border-radius: 25px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-dark:hover {
+  background-color: #333;
+  color: #fff;
+  transform: scale(1.02);
+}

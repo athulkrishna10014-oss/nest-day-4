@@ -1,0 +1,191 @@
+body {
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: #e2e8f0;
+}
+
+/* HERO */
+.hero-title {
+  background: linear-gradient(90deg, #06b6d4, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+  color: #94a3b8;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* CAROUSEL */
+.carousel-wrapper {
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* FEATURE CARDS */
+.feature-card {
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0,255,255,0.12);
+  border-color: rgba(6,182,212,0.4);
+}
+
+.feature-card .icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* FAQ SECTION */
+.faq-section {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+}
+
+.faq-title {
+  background: linear-gradient(90deg, #06b6d4, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.home-wrapper {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+
+  /* Vibrant gradient base */
+  background: linear-gradient(
+    135deg,
+    #ff4d6d,
+    #7c3aed,
+    #06b6d4,
+    #22c55e
+  );
+  background-size: 300% 300%;
+  animation: gradientMove 12s ease infinite;
+}
+
+/* Animated gradient movement */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Floating colorful blobs */
+.home-wrapper::before,
+.home-wrapper::after {
+  content: "";
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  filter: blur(140px);
+  opacity: 0.55;
+  z-index: 0;
+}
+
+/* Pink glow */
+.home-wrapper::before {
+  background: #ff4d6d;
+  top: -120px;
+  left: -120px;
+}
+
+/* Cyan + green glow */
+.home-wrapper::after {
+  background: #22c55e;
+  bottom: -150px;
+  right: -120px;
+}
+
+/* Extra floating light */
+.home-wrapper {
+  background-image:
+    radial-gradient(rgba(255,255,255,0.2) 1px, transparent 1px);
+  background-size: 35px 35px;
+}
+
+/* Content stays above */
+.home-wrapper .container {
+  position: relative;
+  z-index: 2;
+}
+
+.particles {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* base particle */
+.particles span {
+  position: absolute;
+  bottom: -20px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+
+  background: rgba(255,255,255,0.8);
+  box-shadow: 0 0 10px rgba(255,255,255,0.5);
+
+  animation: floatUp linear infinite;
+}
+
+/* different positions + colors */
+.particles span:nth-child(1) { left: 10%; background:#ff4d6d; animation-duration: 12s; }
+.particles span:nth-child(2) { left: 20%; background:#06b6d4; animation-duration: 18s; }
+.particles span:nth-child(3) { left: 30%; background:#7c3aed; animation-duration: 14s; }
+.particles span:nth-child(4) { left: 40%; background:#22c55e; animation-duration: 16s; }
+.particles span:nth-child(5) { left: 50%; background:#facc15; animation-duration: 20s; }
+.particles span:nth-child(6) { left: 60%; background:#fb7185; animation-duration: 15s; }
+.particles span:nth-child(7) { left: 70%; background:#38bdf8; animation-duration: 17s; }
+.particles span:nth-child(8) { left: 80%; background:#a78bfa; animation-duration: 13s; }
+.particles span:nth-child(9) { left: 90%; background:#34d399; animation-duration: 19s; }
+.particles span:nth-child(10) { left: 95%; background:#f97316; animation-duration: 21s; }
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(0);
+    opacity: 0;
+  }
+  10% { opacity: 1; }
+  100% {
+    transform: translateY(-110vh) scale(1);
+    opacity: 0;
+  }
+}
+.card, .feature-card, .carousel-wrapper, .faq-section {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 18px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.hero-section {
+  padding: 80px 20px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #1e1e2f, #2b2b45);
+  color: #fff;
+  overflow: hidden;
+}
+
+.hero-title {
+  letter-spacing: 1px;
+}
+
+.hero-subtitle {
+  max-width: 650px;
+  opacity: 0.85;
+}

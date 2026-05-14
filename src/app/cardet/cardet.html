@@ -1,0 +1,31 @@
+<div class="container py-5" *ngIf="product">
+  <div class="row align-items-center">
+
+    <div class="col-md-5 text-center">
+      <img
+        [src]="product.image"
+        class="img-fluid"
+        style="max-height: 400px"
+      />
+    </div>
+
+    <div class="col-md-7">
+      <h1>{{ product.title }}</h1>
+
+      <p class="text-muted mt-3">
+        {{ product.description }}
+      </p>
+
+      <h2 class="my-4">₹ {{ product.price }}</h2>
+
+      <button class="btn btn-primary btn-lg me-3">
+        Add To Cart
+      </button>
+
+      <button class="btn btn-outline-dark btn-lg">
+        Buy Now
+      </button>
+    </div>
+
+  </div>
+</div>
